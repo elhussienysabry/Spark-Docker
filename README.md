@@ -5,9 +5,13 @@
 [![Docker Compose](https://img.shields.io/badge/Docker%20Compose-v2%2B-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-A self-contained Apache Spark 4.2.1 lab that runs a real standalone cluster in Docker and
-teaches distributed data engineering through 81 curriculum notebooks, from fundamentals to
-production-style case studies.
+**Learning lab.** A self-contained Apache Spark 4.2.1 lab that runs a real standalone cluster in
+Docker and teaches distributed data engineering through 81 curriculum notebooks, from fundamentals
+to end-to-end case studies.
+
+> **Portfolio case study:** [elhussieny.site/#spark-docker](https://elhussieny.site/#spark-docker)  
+> **Docs:** [elhussieny.site/spark](https://elhussieny.site/spark) — this is a hands-on learning lab,
+> not a production benchmark.
 
 The stack includes a Spark master, two workers, a Spark History Server, and JupyterLab.
 Everything runs locally and starts with one command.
@@ -18,8 +22,8 @@ Everything runs locally and starts with one command.
   logs, and post-run history.
 - **81 curriculum notebooks** — 77 core topics across 14 modules plus four end-to-end
   business case studies.
-- **Hands-on throughout** — runnable examples, controlled experiments, production failure
-  modes, and interview questions in every core topic.
+- **Hands-on throughout** — runnable examples, controlled experiments, failure modes,
+  and interview questions in every core topic.
 - **Observable internals** — inspect DAGs, shuffle files, memory spills, task retries, and
   executor loss rather than only reading about them.
 - **Advanced coverage** — execution internals, memory and shuffle tuning, fault tolerance,
